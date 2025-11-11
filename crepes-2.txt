@@ -1,0 +1,8 @@
+ChatGPT said:That means you don’t have permission to push to that repo.
+Possible causes:
+
+You’re not a collaborator on AsmaIDBENSALAH/Projet-Recettes.
+→ Ask the repo owner to add your GitHub account (Jom4ch) as a collaborator.
+
+Your remote uses HTTPS with wrong credentials/token.
+→ Check with:
